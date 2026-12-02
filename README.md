@@ -1,57 +1,54 @@
-# 🛡️ LAB: Implementación de Wazuh | SIEM
+# LAB: Implementación de Wazuh | SIEM
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-008CFF?style=for-the-badge&logo=cisco&logoColor=white)
-![Security](https://img.shields.io/badge/Blue_Team-101345?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-3585f9?style=for-the-badge&logo=wazuh&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-008CFF?style=for-the-badge)
+![Blue Team](https://img.shields.io/badge/Blue_Team-101345?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh-3585F9?style=for-the-badge)
 ![SOC](https://img.shields.io/badge/SOC-171434?style=for-the-badge)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-e95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge)
 
 ---
 
-## 🌟 Descripción
+## Descripción
 
-Registro de la instalación y configuración básica de **Wazuh** como plataforma SIEM/EDR de código abierto.  
-Incluye el despliegue del servidor, el acceso al dashboard, la incorporación de agentes y la verificación de sus capacidades de monitoreo y análisis, orientado a prácticas iniciales de **SOC / Blue Team**.
+Laboratorio de instalación y configuración de **Wazuh** como plataforma SIEM/EDR de código abierto, realizado en un entorno virtualizado propio.
 
----
-
-## 📁 Evidencias
-
-Configuración Inicial: \
-• Máquina virtual dedicada con credenciales locales (`wazuh-user / wazuh`). \
-• Configuración de red estática: `192.168.1.34/24`
-
-Acceso al Dashboard: \
-• Ingreso vía navegador web. \
-• Credenciales por defecto: `admin / admin`
-
-Estado de la Plataforma: \
-• Agentes: 1 activo. \
-• Métricas básicas visibles desde el panel. \
-• Alertas clasificadas por severidad.
-
-Despliegue de Agentes: \
-• Instalación del agente en **Ubuntu 24.04**. \
-• Enlace correcto al servidor Wazuh Manager. \
-• Verificación de servicios (`wazuh-agent`, `wazuh-dashboard`).
+Documenta el despliegue del servidor, el acceso al dashboard, la incorporación de un agente y la verificación de sus capacidades de monitoreo, como base para prácticas de **SOC / Blue Team**.
 
 ---
 
-## 🎯 Objetivos 
+## Entorno
 
-•  Monitorización de endpoints. \
-•  Detección de vulnerabilidades. \
-•  File Integrity Monitoring. \
-•  Threat Hunting básico. \
-•  Integración con MITRE ATT&CK. \
-•  Alertas de malware y anomalías.
+| Componente | Detalle |
+|---|---|
+| Servidor | Máquina virtual dedicada con Wazuh (Manager, Indexer y Dashboard) |
+| Red | Configuración de IP estática en red local de laboratorio |
+| Endpoint | Ubuntu 24.04 con Wazuh Agent |
 
 ---
 
-## 📬 Contacto
+## Qué se hizo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ingrid-k)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ingridkaufmannok@gmail.com)
+**Configuración inicial**
+- Despliegue de la máquina virtual del servidor.
+- Configuración de red estática.
+- Cambio de las credenciales por defecto.
+
+**Acceso al dashboard**
+- Ingreso vía navegador web.
+- Revisión de métricas básicas y alertas clasificadas por severidad.
+
+**Despliegue del agente**
+- Instalación del agente en Ubuntu 24.04.
+- Enlace con el Wazuh Manager.
+- Verificación de servicios (`wazuh-agent`, `wazuh-dashboard`).
+- Confirmación de 1 agente activo en el panel.
+
+---
+
+## Contacto
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)](https://github.com/inn-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ingrid-k/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge)](mailto:ingridkaufmannok@gmail.com)
